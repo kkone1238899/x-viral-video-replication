@@ -21,7 +21,7 @@
 
 **怎么用它搞钱**：拆解爆款做同款，快速涨粉。
 
-**来源**：[yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) · ⭐16305 · 更新于 2026-11-24
+**来源**：[yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) · ⭐17269 · 更新于 2026-12-07
 
 ### viral-video-replicator
 
@@ -34,7 +34,7 @@
 
 **怎么用它搞钱**：对标账号快速复制起号。
 
-**来源**：[dingtom336-gif/viral-video-replicator](https://github.com/dingtom336-gif/viral-video-replicator) · ⭐62 · 更新于 2026-11-20
+**来源**：[dingtom336-gif/viral-video-replicator](https://github.com/dingtom336-gif/viral-video-replicator) · ⭐65 · 更新于 2026-12-04
 
 ### hypit
 
@@ -49,7 +49,7 @@
 
 **怎么用它搞钱**：矩阵号批量复刻爆款起号，或给品牌做"同款爆款结构"代运营。
 
-**来源**：[hypit-ai/hypit](https://github.com/hypit-ai/hypit) · ⭐31330 · 更新于 2026-11-24
+**来源**：[hypit-ai/hypit](https://github.com/hypit-ai/hypit) · ⭐32598 · 更新于 2026-12-07
 
 ### AI-Youtube-Shorts-Generator
 
@@ -62,7 +62,7 @@
 
 **怎么用它搞钱**：给长视频博主/机构做切片代运营（按条收费），或自己切矩阵号涨粉带货。
 
-**来源**：[Anil-matcha/AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) · ⭐6518 · 更新于 2026-11-24
+**来源**：[Anil-matcha/AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) · ⭐6731 · 更新于 2026-12-07
 
 ### @brainextends《AI UGC 0 成本复刻五步法》
 
@@ -179,7 +179,7 @@
 
 **怎么用它搞钱**：把竞品爆款批量反推成提示词翻拍起号，或提供“爆款视频反推拆解”代拆服务按条收费。
 
-**来源**：[LunarXuan/video-prompt-reverse](https://github.com/LunarXuan/video-prompt-reverse) · ⭐73 · 更新于 2026-11-21（最近代码提交 2026-09-04）
+**来源**：[LunarXuan/video-prompt-reverse](https://github.com/LunarXuan/video-prompt-reverse) · ⭐109 · 更新于 2026-12-05（最近代码提交 2026-09-04）
 
 ### video-prompt-reverse（luozhilzh）
 
@@ -192,7 +192,7 @@
 
 **怎么用它搞钱**：用“还原 + 惊艳增强”两档给商家出同款爆款结构代做单，或把反推 + 迭代做成复刻工作流卖给短视频团队。
 
-**来源**：[luozhilzh/video-prompt-reverse](https://github.com/luozhilzh/video-prompt-reverse) · ⭐58 · MIT · 更新于 2026-11-20
+**来源**：[luozhilzh/video-prompt-reverse](https://github.com/luozhilzh/video-prompt-reverse) · ⭐64 · MIT · 更新于 2026-12-04
 
 ### video-prompt-reverse-engineer（coolxxxx）
 
@@ -205,7 +205,7 @@
 
 **怎么用它搞钱**：接 Seedance 同款复刻代做单（广告/短剧/MV），或把“参考片 → Seedance 原生提示词”做成标准化交付流程。
 
-**来源**：[coolxxxx/video-prompt-reverse-engineer](https://github.com/coolxxxx/video-prompt-reverse-engineer) · ⭐39 · MIT · 更新于 2026-11-20（最近代码提交 2026-09-03）
+**来源**：[coolxxxx/video-prompt-reverse-engineer](https://github.com/coolxxxx/video-prompt-reverse-engineer) · ⭐47 · MIT · 更新于 2026-12-05（最近代码提交 2026-09-03）
 
 ### reverse-video-prompt（zhengzhentao86）
 
@@ -218,7 +218,7 @@
 
 **怎么用它搞钱**：给电商品牌做“爆款带货视频同款复刻 + 迭代优化”代运营，按条或按效果收费。
 
-**来源**：[zhengzhentao86/reverse-video-prompt](https://github.com/zhengzhentao86/reverse-video-prompt) · ⭐63 · MIT · 更新于 2026-11-12
+**来源**：[zhengzhentao86/reverse-video-prompt](https://github.com/zhengzhentao86/reverse-video-prompt) · ⭐65 · MIT · 更新于 2026-12-02
 
 ### dance-video-to-prompt（CattleZ）
 
@@ -231,7 +231,7 @@
 
 **怎么用它搞钱**：批量反推舞蹈/穿搭爆款做同款矩阵号，或接“动作类爆款反推 + 卡点复刻”代做单。
 
-**来源**：[CattleZ/dance-video-to-prompt](https://github.com/CattleZ/dance-video-to-prompt) · ⭐149 · 更新于 2026-11-16（最近代码提交 2026-08-22）
+**来源**：[CattleZ/dance-video-to-prompt](https://github.com/CattleZ/dance-video-to-prompt) · ⭐152 · 更新于 2026-12-02（最近代码提交 2026-08-22）
 
 ### @XunDavid80270《火柴人动画 6 步复刻：开源 Skill 实操》
 
@@ -613,7 +613,7 @@
 
 **怎么用它搞钱**：把竞品爆款批量反推成提示词翻拍起号，或提供"爆款视频反推拆解"代拆服务按条收费。
 
-**来源**：[imooooc/video-to-prompt](https://github.com/imooooc/video-to-prompt) · ⭐25 · MIT · 更新于 2026-11-19
+**来源**：[imooooc/video-to-prompt](https://github.com/imooooc/video-to-prompt) · ⭐28 · MIT · 更新于 2026-12-06
 
 ### @KinGao476942《ChatCut＋Grok 三步复刻"小Lin说"剪辑风格：拆分镜沉淀成 skill 再自动剪》
 
@@ -928,6 +928,32 @@
 
 **来源**：[@ai_fengshou](https://x.com/ai_fengshou/status/2124683880968130957)（Article，2026-11-23 09:58；引用帖 [@ibx1112599](https://x.com/ibx1112599/status/2125211494652825941) 2026-11-24 20:54；Article 全文经 fxtwitter API 直读核验）
 
+### @777iiikk《204 条 Muse 爆款提示词开源库：68 位创作者实测，按场景分类照抄》
+
+**核心提炼**
+- 解决什么问题：Muse 写提示词老翻车、不知道爆款提示词长什么样——有人把 X 上 68 位创作者的爆款全拆了，汇总成 204 条实测能打的 Muse 视频提示词（仓库现为 205 条），每条全文引用、注明作者和原帖链接，对照效果直接复制。
+- 核心用法（分类与条数以仓库 README 核验为准）：男友视角 39 条（9:16 竖屏、一镜到底、10 秒一镜）；多镜头卡点 31 条（参考图＋分镜，0.3 秒一步、卡音乐重音）；自拍 Vlog 28 条（手机抖动、噪点参数写死，更像真拍）；另有古装 23 条、奇幻/动画 14 条、舞蹈 14 条、换装转场 5 条、ASMR 2 条等 13 个分类；每条带原帖链接和成片链接，可在 GitHub Pages 搜索页按场景关键词检索。
+- 什么时候用 / 常见坑：写 Muse 提示词没思路时直接抄同类；注意仓库由 API 平台 apimodels.app 整理（README 已披露），部分提示词只在 Muse App 内可用、走 API 会受限；帖子说的 204 条与仓库现 205 条差 1 条，以仓库为准。
+
+**适用场景**：用 Muse 做爆款短视频、想快速套用已验证提示词的创作者。
+
+**怎么用它搞钱**：按场景抄爆款提示词批量出同款短视频起号；或接"爆款提示词代找/代改"单。
+
+**来源**：[@777iiikk](https://x.com/777iiikk/status/2129612860817125651)（2026-12-07 00:24；正文与时间戳经 fxtwitter API 核验；仓库 [apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts) 经 GitHub API 核验真实，526★、CC-BY-4.0、2026-12-07 更新；浏览器版"角色替换 27 条/运动镜头 24 条/氛围感 14 条/旅行 12 条/情绪 11 条"九分类与原帖及仓库 README 均不符不采用，分类以仓库 README 为准）
+
+### @KingBossHello《Gemini 逐秒拉片扒爆款：原片直扔 Google AI Studio，1:1 复刻前 3 秒动作＋鼓点切镜》
+
+**核心提炼**
+- 解决什么问题：照着改文案复刻爆款只得 200 播放——转文字稿再改写只剩干巴巴台词，同行前 3 秒靠什么动作留人、哪句话压低语气、音乐重音卡在哪一秒切镜头，全丢了。
+- 核心用法（4 步）：1) 刷到同行几万赞的爆款，下载无水印原片；2) 直接传进完全免费的 Google AI Studio 的 Gemini；3) 发一句指令："按秒拆解这条视频：标出前3秒留人画面动作、每次切镜头的时间点、音乐重音卡点位置和说话语气变化；最后保留它的全套节奏骨架，换成我的重写一份能直接照着拍的分镜脚本。"；4) 按 Gemini 给的"节奏骨架＋分镜脚本"照着拍，把画面钩子和剪辑卡点整套扒下来。
+- 什么时候用 / 常见坑：复刻同行爆款、起号冷启动时用；关键是别再走"视频转文字稿"笨办法——Gemini 能同时盯画面、听原声逐秒拉片，豆包/ChatGPT 拆视频作者实测效果不佳；原片需无水印；作者称"起号至少少走半年弯路"为个人说法未独立核验。
+
+**适用场景**：小红书/抖音起号、想 1:1 复刻同行爆款节奏的创作者。
+
+**怎么用它搞钱**：用这套扒片法批量复制同赛道爆款结构起号；或接"爆款拆解＋复刻代拍"单。
+
+**来源**：[@KingBossHello](https://x.com/KingBossHello/status/2129691853343899883)（2026-12-07 05:38；正文与时间戳经 fxtwitter API 核验，配图未完整读取但正文含完整指令与方法；浏览器版称方法在配图中未带回，与 API 原文不符，以 API 全文为准）
+
 ## 收录标准
 
 - 来源：X 博主实战分享（原帖 / 评论区 / 引用链）及 GitHub 高星项目
@@ -956,6 +982,8 @@
 发现好的复制爆款 prompt / skill，欢迎提 Issue 或 PR（格式见 CONTRIBUTING.md）。
 
 ## 更新日志
+
+- 2026-12-07 早档：新增 2 个 X 来源条目（@777iiikk 204 条 Muse 爆款提示词开源库：68 位创作者实测＋13 分类＋搜索页（仓库现 205 条，526★）、@KingBossHello Gemini 逐秒拉片扒爆款：原片直扔 Google AI Studio＋一句指令出节奏骨架与分镜脚本）；2 帖正文与时间戳均经 fxtwitter API 逐条直读核验（12-07 00:24／05:38 北京）；浏览器报告偏差已按 API 原文纠正（@777iiikk 浏览器版九分类（角色替换 27 条等）与原帖及仓库 README 均不符不采用，分类以仓库 README 为准，帖称 204 条、仓库现 205 条；@KingBossHello 浏览器版称方法在配图中未带回，API 原文含完整指令与方法，以 API 全文为准）；去重：apimodels/muse-video-prompts 与库内现有条目无重合，Gemini 逐秒拉片与库内 @ReignSwords 扒爆款条目方法不同；GitHub 侧 0 个新收录（文档关键词 `viral video replicator` / `video reverse prompt` 前排均为库内已有或 ≤1★；补充 `video to prompt` / `video prompt reverse` / `viral video clone` 同样无新面孔；gracech0322-cmd/promptlab-image-video-to-prompt 58★ 第四次暂缓——README 仍明言不支持平台在线视频分析、仅本地视频文件）；另刷新 10 个老条目 star（hypit 31330→32598、awesome-opus5-5-videos 16305→17269、AI-Youtube-Shorts-Generator 6518→6731、LunarXuan 73→109、luozhilzh 58→64、coolxxxx 39→47、viral-video-replicator 62→65、dance-video-to-prompt 149→152、zhengzhentao86 63→65、imooooc 25→28，均为当日 GitHub API 实测）；2 组关键词×Latest（复制爆款、爆款复刻）＋2 组 Google 补充搜索（反推提示词、爆款拆解，均 0 结果），登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：浏览器任务被提前叫停，8 组中文关键词与 6 组英文关键词及 7 位重点作者时间线未查（留待午档补查），已查的两组只翻有限深度、未穷尽 11-24 至 12-07 全部结果；覆盖至约 09:10，之后新帖不在本次范围；条目总数 72；指针未推进（21:00 档负责）
 
 - 2026-11-24 晚档：新增 6 个 X 来源条目（@duange6099 复刻视频发 B 站一夜涨粉 900+：爆火三处＋分屏逐秒验收＋Renoise 手机端复刻（Article）、@billzackfo 簇状假睫毛获客模板：90 秒上手教程＋15–30 秒妆容成片＋7 天测试计划（Article）、@xqliu ViralForge：爆款 DNA 报告＋换产品重搭＋10 个变体 A/B 测、@YYsnitxqqk 白模管动作、图片管人物：热门动作迁移＋《杀死比尔》名场面复刻（边界）、@sssky808 Gemini 暴力复刻爆款视频框架：资产卡＋15 秒分段物理反推（Article）、@ai_fengshou 21 万播放 TikTok 舞剑视频复刻拍法：近景—全身—近景三段式（Article，经 @ibx1112599 引用））；9 帖正文与时间戳均经 fxtwitter API 逐条直读核验（11-23 09:58／11-24 15:19／17:41／18:03／18:05／19:12／19:30／19:35／20:54 北京；duange6099、billzackfo、sssky808、ai_fengshou 四篇 Article 全文已读；ai_fengshou 原帖 11-23 09:58）；浏览器报告偏差已按 API 原文纠正（@sssky808 以 API 原文三步闭环＋双路径＋资产双标准＋15 秒独立单元为准，浏览器版虎先锋案例与 Nano Banana 4 Neon 说法在 API 原文未见不采用；@ai_fengshou 为近景—全身—近景三段式、非浏览器版"两段舞剑"）；去重／排除：@RachidSettas Hypit 工具介绍与库内 hypit GitHub 条目重合不重复计，仅把字幕/音效/动画自动对齐＋三个官方案例＋100 个 AI 角色素材补入 hypit 条目、星数刷新 31231→31330；@canghe Gemini 4 Neon 四种玩法复刻部分仅一句无步骤、@kaixiwang9628 单句"把原片字幕擦干净"加工具链接、@leo_xiaolei X 创作者收益复盘非视频复刻、@LyuJot 抄生意通用逻辑、@leonfu2012 Muse 运营 YouTube 7 个 Agent 均未计入；"AI 复刻"组多为图片复刻已筛除；英文组无窗口内命中，@bizibeast rea-video 帖发表于 11-23 22:09、在今日窗口之前未收录；8 组关键词×Latest＋8 位作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；覆盖至约 21:11，之后新帖不在本次范围；GitHub 侧本档不做（一天一次、早档已做）；条目总数 70
 
